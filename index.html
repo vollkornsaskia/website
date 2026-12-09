@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your Name – Cryptography researcher</title>
+<meta name="description" content="Academic and professional profile of Your Name: positions, education and publications in cryptography.">
+<style>
+  :root{
+    --bg:#f4f6f8; --ink:#16212e; --muted:#5b6876; --line:#c9d2db; --accent:#0d5c63;
+    --serif: "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+    --sans: system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#10161d; --ink:#e6ebf0; --muted:#9aa7b4; --line:#2c3947; --accent:#5cc4cc; }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+  body{margin:0;background:var(--bg);color:var(--ink);font:1.05rem/1.65 var(--serif)}
+  a{color:var(--accent);text-underline-offset:.2em}
+  a:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:2px}
+  main,header,footer{max-width:46rem;margin:0 auto;padding:0 1.25rem}
+  header{padding-top:4rem;padding-bottom:2rem}
+  h1{font-size:clamp(2.6rem,8vw,4.2rem);line-height:1.02;margin:0 0 .6rem;font-weight:700;letter-spacing:-.02em}
+  .tagline{font:1.1rem/1.5 var(--sans);color:var(--muted);margin:0 0 1.2rem;max-width:36rem}
+  nav{font:.95rem var(--sans);display:flex;gap:1.4rem;flex-wrap:wrap}
+  h2{font:600 1.5rem/1.2 var(--sans);margin:3.2rem 0 1.2rem;padding-top:1.2rem;border-top:1px solid var(--line)}
+  /* timeline: content really is chronological */
+  .timeline{list-style:none;margin:0;padding:0}
+  .timeline li{display:grid;grid-template-columns:8.5rem 1fr;gap:0 1.5rem;padding-bottom:1.6rem;position:relative}
+  .timeline .when{font:.92rem/1.7 var(--sans);color:var(--muted)}
+  .timeline h3{font:600 1.1rem/1.4 var(--sans);margin:0}
+  .timeline .where{color:var(--muted);margin:0}
+  .timeline p{margin:.4rem 0 0}
+  .timeline li::before{content:"";position:absolute;left:8.5rem;top:.55rem;bottom:-.2rem;width:1px;background:var(--line);transform:translateX(.75rem)}
+  .timeline li::after{content:"";position:absolute;left:8.5rem;top:.5rem;width:.6rem;height:.6rem;border-radius:50%;background:var(--accent);transform:translateX(.45rem)}
+  .timeline li:last-child::before{display:none}
+  .timeline li > div{padding-left:.9rem}
+  .pubs{list-style:none;margin:0;padding:0}
+  .pubs li{padding:0 0 1.2rem 0}
+  .pubs .title{font-weight:700}
+  .pubs .meta{font:.92rem/1.5 var(--sans);color:var(--muted);display:block;margin-top:.15rem}
+  .pubs .links{font:.92rem var(--sans)}
+  .year{font:600 1rem var(--sans);margin:1.8rem 0 .8rem;color:var(--accent)}
+  footer{padding-top:3rem;padding-bottom:3rem;font:.9rem var(--sans);color:var(--muted)}
+  footer a{margin-right:1rem}
+  @media (max-width:36rem){
+    .timeline li{grid-template-columns:1fr}
+    .timeline li::before,.timeline li::after{display:none}
+    .timeline li > div{padding-left:0}
+    .timeline .when{margin-bottom:.1rem}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Your Name</h1>
+  <p class="tagline">Researcher in cryptography and security. Karlsruhe, Germany.</p>
+  <nav aria-label="Sections">
+    <a href="#positions">Positions</a>
+    <a href="#education">Education</a>
+    <a href="#publications">Publications</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+  <section id="positions" aria-labelledby="h-pos">
+    <h2 id="h-pos">Positions</h2>
+    <ol class="timeline">
+      <li>
+        <span class="when">2022 – today</span>
+        <div>
+          <h3>Research assistant, Cryptography and Security</h3>
+          <p class="where">KASTEL Institute, Karlsruhe Institute of Technology (KIT)</p>
+          <p>Describe your research focus and responsibilities here, in one or two sentences.</p>
+        </div>
+      </li>
+      <li>
+        <span class="when">2020 – 2022</span>
+        <div>
+          <h3>Research assistant, Decentralized Systems and Network Services</h3>
+          <p class="where">KASTEL Institute, Karlsruhe Institute of Technology (KIT)</p>
+          <p>Research on Byzantine fault tolerance, consensus protocols, CRDTs and trusted execution environments.</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <section id="education" aria-labelledby="h-edu">
+    <h2 id="h-edu">Education</h2>
+    <ol class="timeline">
+      <li>
+        <span class="when">2020 – 2026</span>
+        <div>
+          <h3>Doctorate in Computer Science (Cryptography)</h3>
+          <p class="where">Karlsruhe Institute of Technology (KIT)</p>
+          <p>Dissertation: <em>Title of your thesis</em>. Defended on 9 November 2026.</p>
+        </div>
+      </li>
+      <li>
+        <span class="when">2018 – 2020</span>
+        <div>
+          <h3>M.Sc. Computer Science (Informatik)</h3>
+          <p class="where">Karlsruhe Institute of Technology (KIT)</p>
+        </div>
+      </li>
+      <li>
+        <span class="when">2013 – 2018</span>
+        <div>
+          <h3>B.Sc. Computer Science (Informatik)</h3>
+          <p class="where">Karlsruhe Institute of Technology (KIT)</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <section id="publications" aria-labelledby="h-pub">
+    <h2 id="h-pub">Publications</h2>
+
+    <h3 class="year">2026</h3>
+    <ul class="pubs">
+      <li>
+        <span class="title">Title of your paper</span>
+        <span class="meta">Your Name, Co-Author One, Co-Author Two. In: <em>Venue name</em>, 2026.</span>
+        <span class="links"><a href="#">PDF</a> · <a href="#">DOI</a> · <a href="#">ePrint</a></span>
+      </li>
+    </ul>
+
+    <h3 class="year">2025</h3>
+    <ul class="pubs">
+      <li>
+        <span class="title">Title of another paper</span>
+        <span class="meta">Your Name, Co-Author One. In: <em>Venue name</em>, 2025.</span>
+        <span class="links"><a href="#">PDF</a> · <a href="#">DOI</a></span>
+      </li>
+    </ul>
+  </section>
+
+  <section id="contact" aria-labelledby="h-contact">
+    <h2 id="h-contact">Contact</h2>
+    <p>Email: <a href="mailto:you@example.com">you@example.com</a></p>
+    <p>Karlsruhe Institute of Technology, Karlsruhe, Germany</p>
+  </section>
+
+</main>
+
+<footer>
+  <a href="impressum.html">Impressum</a>
+  <span>© 2026 Your Name</span>
+</footer>
+
+</body>
+</html>
